@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:flutter-shadcn-ui.mariuti.com)",
+      "WebSearch"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
